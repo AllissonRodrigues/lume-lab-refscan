@@ -1,0 +1,19 @@
+{
+  "manual_popup": "passed",
+  "cold": {
+    "raw_refs": 8,
+    "confirmed_refs": 9,
+    "metrics": "Desempenho da captura\nTempo total\n0.88 s\nOCR\n0.53 s\nInicialização\n0.32 s\nConfiança OCR\n95.0%\n\nPrimeira inicialização · 1500×1150 px · A confiança não mede a precisão das referências.\n\nExportar medições (1)"
+  },
+  "warm": {
+    "raw_refs": 8,
+    "confirmed_refs": 9,
+    "metrics": "Desempenho da captura\nTempo total\n0.45 s\nOCR\n0.43 s\nInicialização\n0.00 s\nConfiança OCR\n95.0%\n\nMotor reutilizado · 1500×1150 px · A confiança não mede a precisão das referências.\n\nExportar medições (2)"
+  },
+  "offline": {
+    "raw_refs": 8,
+    "confirmed_refs": 9,
+    "metrics": "Desempenho da captura\nTempo total\n0.66 s\nOCR\n0.51 s\nInicialização\n0.14 s\nConfiança OCR\n95.0%\n\nPrimeira inicialização · 1500×1150 px · A confiança não mede a precisão das referências.\n\nExportar medições (1)"
+  },
+  "fake_camera": "passed: video, capture, stop (not physical camera)"
+}

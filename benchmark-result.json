@@ -1,0 +1,84 @@
+{
+  "environment": "Node v24.24.0 / Tesseract.js 6 (WASM), não navegador/mobile",
+  "fixture": "tests/fixtures/pagina.png",
+  "runs": [
+    {
+      "run": 1,
+      "initMs": 130.600053,
+      "recognizeMs": 471.293993,
+      "parserMs": 5.669379000000049,
+      "totalMs": 601.894046,
+      "confidence": 95,
+      "text": "A condição humana\n\nPágina de teste criada para o laboratório.\nA condição humana é examinada à luz das\nEscrituras (Cl 1.21; Rm 8.7).\n\nConsulte também Ef 2.3; Fp 3.19; C1 2.18;\nRm 8.5. Compare Rm 1.19; 2.14, 15.\nEstas referências servem para verificar o\n\nreconhecimento óptico e o parser.\n",
+      "valid": [
+        "Colossenses 1:21",
+        "Romanos 8:7",
+        "Efésios 2:3",
+        "Filipenses 3:19",
+        "Romanos 8:5",
+        "Romanos 1:19",
+        "Romanos 2:14",
+        "Romanos 2:15"
+      ],
+      "invalid": [],
+      "suggestions": [
+        {
+          "index": 166,
+          "original": "C1",
+          "replacement": "Cl",
+          "context": "C1 2.18"
+        }
+      ],
+      "afterConfirmedCorrections": [
+        "Colossenses 1:21",
+        "Romanos 8:7",
+        "Efésios 2:3",
+        "Filipenses 3:19",
+        "Colossenses 2:18",
+        "Romanos 8:5",
+        "Romanos 1:19",
+        "Romanos 2:14",
+        "Romanos 2:15"
+      ]
+    },
+    {
+      "run": 2,
+      "initMs": 0,
+      "recognizeMs": 395.8113350000001,
+      "parserMs": 0.19198099999994156,
+      "totalMs": 395.8113350000001,
+      "confidence": 95,
+      "text": "A condição humana\n\nPágina de teste criada para o laboratório.\nA condição humana é examinada à luz das\nEscrituras (Cl 1.21; Rm 8.7).\n\nConsulte também Ef 2.3; Fp 3.19; C1 2.18;\nRm 8.5. Compare Rm 1.19; 2.14, 15.\nEstas referências servem para verificar o\n\nreconhecimento óptico e o parser.\n",
+      "valid": [
+        "Colossenses 1:21",
+        "Romanos 8:7",
+        "Efésios 2:3",
+        "Filipenses 3:19",
+        "Romanos 8:5",
+        "Romanos 1:19",
+        "Romanos 2:14",
+        "Romanos 2:15"
+      ],
+      "invalid": [],
+      "suggestions": [
+        {
+          "index": 166,
+          "original": "C1",
+          "replacement": "Cl",
+          "context": "C1 2.18"
+        }
+      ],
+      "afterConfirmedCorrections": [
+        "Colossenses 1:21",
+        "Romanos 8:7",
+        "Efésios 2:3",
+        "Filipenses 3:19",
+        "Colossenses 2:18",
+        "Romanos 8:5",
+        "Romanos 1:19",
+        "Romanos 2:14",
+        "Romanos 2:15"
+      ]
+    }
+  ]
+}
